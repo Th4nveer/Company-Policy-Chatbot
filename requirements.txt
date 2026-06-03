@@ -1,0 +1,7 @@
+agno[huggingface,chroma]
+fastapi>=0.110.0
+uvicorn[standard]
+python-dotenv>=1.0.0
+sqlalchemy>=2.0.0
+aiosqlite>=0.20.0
+pypdf>=4.0.0
